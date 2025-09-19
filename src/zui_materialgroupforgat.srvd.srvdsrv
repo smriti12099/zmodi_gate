@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_MaterialGroupForGat_S'
+define service ZUI_MATERIALGROUPFORGAT {
+  expose ZI_MATERIALGROUPFORGAT_S as MaterialGroupForAll;
+  expose ZI_MATERIALGROUPFORGAT as MaterialGroupForGat;
+}

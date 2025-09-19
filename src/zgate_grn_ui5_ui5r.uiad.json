@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "GM App"
+  },
+  "ui5AppDetails": {
+    "appId": "testzapp"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_CD3263390745BAF6F2D85C1F8B3D908E4F817995_TM",
+    "semanticObject": "Object",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_CD3263390745BAF6F2D85C1F8B3D908E4F817995_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "GM App"
+      }
+    }
+  ]
+}

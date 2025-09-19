@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "weighment application"
+  },
+  "ui5AppDetails": {
+    "appId": "weighment_1"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_B471AAFB8A75EA0A9016B902C689177119EC03A2_TM",
+    "semanticObject": "zweigh_so",
+    "action": "DISPLAY",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_B471AAFB8A75EA0A9016B902C689177119EC03A2_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "weighment application",
+        "subtitle": "weighment application"
+      }
+    }
+  ]
+}
